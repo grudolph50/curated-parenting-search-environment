@@ -1,0 +1,341 @@
+{
+ "pages": [
+  {
+   "topic": "Sleep",
+   "title": "Stages of Newborn Sleep",
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/phases-of-sleep.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "sleep twitching movement noisy grunting rem"
+  },
+  {
+   "topic": "Sleep",
+   "title": "Getting Your Baby to Sleep",
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/getting-your-baby-to-sleep.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "night waking wake nap bedtime routine how long hours"
+  },
+  {
+   "topic": "Sleep",
+   "title": "How to Keep Your Sleeping Baby Safe: AAP Policy Explained",
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "sleep crib back stomach roll blanket pillow bed sharing swaddle"
+  },
+  {
+   "topic": "Sleep",
+   "title": "Separation Anxiety & Sleeping Trouble in Young Children",
+   "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/separation-anxiety-and-sleeping.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "night waking wake bedtime clingy cry"
+  },
+  {
+   "topic": "Sleep",
+   "title": "Good Night, Sleep Tight: How to Swaddle Your Baby",
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/Good-Night-Sleep-Tight.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "swaddle startle"
+  },
+  {
+   "topic": "Eating",
+   "title": "How Often and How Much Should Your Baby Eat?",
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/How-Often-and-How-Much-Should-Your-Baby-Eat.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "eat formula ounces hunger growth spurt amount"
+  },
+  {
+   "topic": "Eating",
+   "title": "When Can Babies Start Solid Foods? Readiness & Feeding Tips",
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/starting-solid-foods.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "solid foods puree cereal eat"
+  },
+  {
+   "topic": "Eating",
+   "title": "When to Introduce Egg, Peanut Butter & Other Common Food Allergens to a Baby",
+   "url": "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/when-to-introduce-egg-peanut-butter-and-other-common-food-allergens-to-your-baby-food-allergy-prevention-tips.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "allergy allergies"
+  },
+  {
+   "topic": "Eating",
+   "title": "Baby-Led Weaning: Is It Safe?",
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/feeding-nutrition/Pages/baby-led-weaning-is-it-safe.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "solid foods finger food gagging"
+  },
+  {
+   "topic": "Eating",
+   "title": "Feeding & Nutrition Tips: Your 1-Year-Old",
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/Feeding-and-Nutrition-Your-One-Year-Old.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "eat appetite refusing diet milk"
+  },
+  {
+   "topic": "Eating",
+   "title": "Picky Eating in Toddlers: 10 Tips for Parents",
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/Picky-Eaters.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "picky eat refusing food refuses vegetables appetite diet"
+  },
+  {
+   "topic": "Eating",
+   "title": "Making Sure Your Child is Eating Enough",
+   "url": "https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Making-Sure-Your-Child-is-Eating-Enough.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "eat appetite enough diet refusing"
+  },
+  {
+   "topic": "Eating",
+   "title": "Serving Sizes for Toddlers",
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/nutrition/Pages/serving-sizes-for-toddlers.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "portion amount eat diet"
+  },
+  {
+   "topic": "Behavior",
+   "title": "Top Tips for Surviving Tantrums",
+   "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Temper-Tantrums.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "tantrum behavior screaming"
+  },
+  {
+   "topic": "Behavior",
+   "title": "10 Tips to Prevent Aggressive Behavior in Young Children",
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Aggressive-Behavior.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "biting hitting kicking behavior"
+  },
+  {
+   "topic": "Behavior",
+   "title": "What’s the Best Way to Discipline My Child?",
+   "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Disciplining-Your-Child.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "behavior discipline limits time out not listening"
+  },
+  {
+   "topic": "Behavior",
+   "title": "How to Ease Your Child’s Separation Anxiety",
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Soothing-Your-Childs-Separation-Anxiety.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "clingy crying leave daycare behavior"
+  },
+  {
+   "topic": "Behavior",
+   "title": "Emotional and Social Development: 8 to 12 Months",
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/pages/Emotional-and-Social-Development-8-12-Months.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "clingy strangers behavior shy"
+  },
+  {
+   "topic": "Behavior",
+   "title": "Social & Emotional Development: 1 Year Olds",
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Emotional-Development-1-Year-Olds.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "behavior clingy moods"
+  },
+  {
+   "topic": "Behavior",
+   "title": "Emotional Development: 2 Year Olds",
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/emotional-development-2-year-olds.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "behavior moods tantrum"
+  },
+  {
+   "topic": "Behavior",
+   "title": "Common Childhood Habits",
+   "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Common-Childhood-Habits.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "head banging rocking body thumb sucking sleep movement behavior"
+  },
+  {
+   "topic": "Behavior",
+   "title": "Self-Soothing: Help Your Baby Learn This Life Skill",
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Self-Soothing-Helping-Your-Baby-Learn-This-Life-Skill.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "crying soothe calm fussy"
+  },
+  {
+   "topic": "Behavior",
+   "title": "The Right Age to Potty Train",
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/the-right-age-to-toilet-train.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "potty training"
+  },
+  {
+   "topic": "Illness",
+   "title": "Fever: When to Call the Pediatrician",
+   "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/When-to-Call-the-Pediatrician.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "fever call doctor"
+  },
+  {
+   "topic": "Illness",
+   "title": "Fever and Your Baby",
+   "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/Fever-and-Your-Baby.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "fever"
+  },
+  {
+   "topic": "Illness",
+   "title": "Infantile Spasms: Symptoms, Causes & Treatment",
+   "url": "https://www.healthychildren.org/English/health-issues/conditions/seizures/Pages/Infantile-Spasms-What-Parents-Need-to-Know.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "jerking twitching movement seizure spasm"
+  },
+  {
+   "topic": "Teeth",
+   "title": "Teething Pain Relief: How to Soothe Your Baby’s Discomfort",
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/teething-tooth-care/Pages/Teething-Pain.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "teething"
+  },
+  {
+   "topic": "Medicines",
+   "title": "Acetaminophen Dosing Tables for Fever and Pain in Children",
+   "url": "https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Acetaminophen-for-Fever-and-Pain.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "tylenol dose dosage fever"
+  },
+  {
+   "topic": "Medicines",
+   "title": "Ibuprofen Dosing Table for Fever and Pain",
+   "url": "https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Ibuprofen-for-Fever-and-Pain.aspx",
+   "org": "HealthyChildren.org, American Academy of Pediatrics",
+   "find": "motrin dose dosage fever"
+  },
+  {
+   "topic": "Sleep",
+   "title": "Myoclonus",
+   "url": "https://www.ninds.nih.gov/health-information/disorders/myoclonus",
+   "org": "National Institute of Neurological Disorders and Stroke",
+   "find": "twitching jerking movement sleep newborn"
+  },
+  {
+   "topic": "Eating",
+   "title": "Feeding Your Toddler (1–3 Years Old)",
+   "url": "https://headstart.gov/nutrition/article/feeding-your-toddler-1-3-years-old",
+   "org": "Head Start",
+   "find": "eat picky appetite food diet"
+  },
+  {
+   "topic": "Behavior",
+   "title": "Biting: A Fact Sheet for Families",
+   "url": "https://headstart.gov/mental-health/article/biting-fact-sheet-families",
+   "org": "Head Start",
+   "find": "biting behavior"
+  },
+  {
+   "topic": "Behavior",
+   "title": "Understanding and Managing Children’s Behaviors",
+   "url": "https://headstart.gov/mental-health/article/understanding-managing-childrens-behaviors",
+   "org": "Head Start",
+   "find": "behavior tantrum hitting"
+  },
+  {
+   "topic": "Eating",
+   "title": "Toddlers",
+   "url": "https://www.nutrition.gov/topics/nutrition-life-stage/toddlers",
+   "org": "Nutrition.gov",
+   "find": "nutrition eat food diet"
+  }
+ ],
+ "questions": [
+  {
+   "topic": "Sleep",
+   "items": [
+    [
+     "Baby twitches or jerks while asleep",
+     [
+      "Myoclonus",
+      "Stages of Newborn Sleep",
+      "Infantile Spasms: Symptoms, Causes & Treatment"
+     ]
+    ],
+    [
+     "Baby rolls over during sleep",
+     [
+      "About Back Sleeping#What if my baby rolls",
+      "How to Keep Your Sleeping Baby Safe: AAP Policy Explained"
+     ]
+    ],
+    [
+     "Baby keeps waking at night",
+     [
+      "About Back Sleeping#What if my baby can’t get used",
+      "Getting Your Baby to Sleep",
+      "Separation Anxiety & Sleeping Trouble in Young Children"
+     ]
+    ],
+    [
+     "Baby rocks or bangs their head at bedtime",
+     [
+      "Common Childhood Habits"
+     ]
+    ]
+   ]
+  },
+  {
+   "topic": "Eating",
+   "items": [
+    [
+     "Baby suddenly isn’t eating much",
+     [
+      "Common breastfeeding challenges#Challenge: Nursing strike",
+      "How Often and How Much Should Your Baby Eat?",
+      "Making Sure Your Child is Eating Enough"
+     ]
+    ],
+    [
+     "Toddler eats less or is picky",
+     [
+      "Picky Eating in Toddlers: 10 Tips for Parents",
+      "Feeding & Nutrition Tips: Your 1-Year-Old",
+      "Feeding Your Toddler (1–3 Years Old)"
+     ]
+    ],
+    [
+     "Starting solids and foods to avoid",
+     [
+      "Infant and Newborn Nutrition",
+      "When Can Babies Start Solid Foods? Readiness & Feeding Tips",
+      "When to Introduce Egg, Peanut Butter & Other Common Food Allergens to a Baby"
+     ]
+    ]
+   ]
+  },
+  {
+   "topic": "Behavior",
+   "items": [
+    [
+     "Clingy or upset when I leave",
+     [
+      "How to Ease Your Child’s Separation Anxiety",
+      "Emotional and Social Development: 8 to 12 Months"
+     ]
+    ],
+    [
+     "Tantrums",
+     [
+      "Top Tips for Surviving Tantrums",
+      "Understanding and Managing Children’s Behaviors"
+     ]
+    ],
+    [
+     "Biting or hitting",
+     [
+      "Biting: A Fact Sheet for Families",
+      "10 Tips to Prevent Aggressive Behavior in Young Children"
+     ]
+    ],
+    [
+     "Setting limits",
+     [
+      "What’s the Best Way to Discipline My Child?",
+      "Parenting"
+     ]
+    ]
+   ]
+  }
+ ],
+ "milestones": []
+}
